@@ -10,7 +10,6 @@
 
 ## Services
 - General contractor
-- Service establishment
 
 ## Guides
 - [Water intrusion testing Los Angeles homeowners can plan around](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/water-intrusion-testing-los-angeles/): Water intrusion testing Los Angeles can help clarify a leak before repairs begin. Contact Exterior Systems Construction to discuss your home or building today
@@ -52,4 +51,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/news/rss.xml)
-- [Main resource site](https://exterior-systems-construction-la.localbusinesses1.chatgpt.site/news/2026-12-09-los-angeles-property-teams-get-new-guide-to-scoping-water/)
+- [Main resource site](https://exterior-systems-construction-la.localbusinesses1.chatgpt.site)
