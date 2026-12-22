@@ -12,8 +12,8 @@
 - General contractor
 
 ## Guides
-- [Water intrusion testing Los Angeles homeowners can plan around](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/water-intrusion-testing-los-angeles/): Water intrusion testing Los Angeles can help clarify a leak before repairs begin. Contact Exterior Systems Construction to discuss your home or building today
 - [Water Leak Detection Los Angeles for Exterior Leaks](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/water-leak-detection-los-angeles/): Water leak detection Los Angeles can help trace exterior moisture and guide repair planning. Talk with Exterior Systems Construction in Los Angeles today.
+- [Water intrusion testing Los Angeles homeowners can plan around](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/water-intrusion-testing-los-angeles/): Water intrusion testing Los Angeles can help clarify a leak before repairs begin. Contact Exterior Systems Construction to discuss your home or building today
 - [Roof Leak Detection Los Angeles for Homeowners](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/roof-leak-detection-los-angeles/): Roof leak detection Los Angeles helps connect indoor signs with roof evaluation and repair planning. Call Exterior Systems Construction to discuss your home.
 - [Waterproofing Contractor Los Angeles Homeowners Can Call](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/waterproofing-contractor-los-angeles/): Need a waterproofing contractor Los Angeles homeowners can consult? Get help tracing moisture and planning exterior repairs in Los Angeles. Call today.
 - [Balcony Waterproofing in Los Angeles](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/balcony-waterproofing-los-angeles/): If you are looking for balcony waterproofing in Los Angeles, the repair should address the full path water can take, including the deck, edges, drains, and wa
@@ -51,4 +51,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/exterior-systems-construction-los-angeles/news/rss.xml)
-- [Main resource site](https://exterior-systems-construction-la.localbusinesses1.chatgpt.site)
+- [Main resource site](https://exterior-systems-construction-la.localwebsites.chatgpt.site)
